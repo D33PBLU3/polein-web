@@ -172,6 +172,12 @@ Nothing is posted in this phase. It only produces text.
 
 ## Phase 4 — Automation (Claude, ~1 session)
 
+> **Interim (since 2026-11-30):** a scheduled task in the Claude desktop app on Dario's Mac
+> ("Polein: publicar posts del día", daily ~10:00 Guadalajara) runs
+> `node scripts/social/publish.js --due` and commits `social/published.json`. It only runs while
+> the Mac and the app are on; missed days catch up on the next run. Phase 4 replaces it with
+> GitHub Actions.
+
 - [ ] `social-draft.yml`: Mondays ~8:00 Guadalajara time + manual "Run workflow"
       button. Drafts the next **3 posts** for the week (Tue/Thu/Sat), using the
       **Batch API** (50% off), renders the images, opens a PR titled
