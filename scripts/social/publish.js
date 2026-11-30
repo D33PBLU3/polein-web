@@ -17,6 +17,8 @@
 //   node scripts/social/publish.js --id <post-id> --dry-run   # show what would be posted
 //   node scripts/social/publish.js --id <post-id>             # publish
 //     --only facebook|instagram                               # one network only
+//   node scripts/social/publish.js --due [--dry-run]           # every approved post whose
+//     scheduledAt has arrived (Guadalajara time); used by the daily job
 //   node scripts/social/publish.js --id <post-id> --update-facebook-text
 //     # replace the text of the already-published Facebook post with
 //     # item.facebook.message (Instagram captions can't be edited by API)
@@ -43,9 +45,12 @@ function parseArgs(argv) {
     else if (argv[i] === "--only") o.only = argv[++i];
     else if (argv[i] === "--dry-run") o.dryRun = true;
     else if (argv[i] === "--update-facebook-text") o.updateFb = true;
+    else if (argv[i] === "--due") o.due = true;
+    else if (argv[i] === "--date") o.date = argv[++i]; // with --due: pretend today is this date (testing)
     else throw new Error(`Unknown option ${argv[i]}`);
   }
-  if (!o.id) throw new Error("Usage: node scripts/social/publish.js --id <post-id> [--dry-run] [--only facebook|instagram]");
+  if (!o.id && !o.due) throw new Error("Usage: node scripts/social/publish.js --id <post-id> | --due  [--dry-run] [--only facebook|instagram]");
+  if (o.date && !/^\d{4}-\d{2}-\d{2}$/.test(o.date)) throw new Error("--date must be YYYY-MM-DD");
   if (o.only && !["facebook", "instagram"].includes(o.only)) throw new Error("--only must be facebook or instagram");
   return o;
 }
@@ -152,40 +157,35 @@ async function publishInstagram(item, urls, igId, pageId) {
   return { mediaId: pub.id, permalink: info.permalink || null };
 }
 
-async function main() {
-  const o = parseArgs(process.argv.slice(2));
-  loadEnv();
+// Today's date in Guadalajara (YYYY-MM-DD), so "due" doesn't depend on the
+// machine's or CI's time zone.
+const todayMx = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Mexico_City" }).format(new Date());
 
-  const queue = readJson(QUEUE, []);
-  const item = queue.find((q) => q.id === o.id);
-  if (!item) throw new Error(`No post "${o.id}" in social/queue.json`);
-  if (!item.images || !item.images.length) throw new Error("No images yet. Run: node scripts/social/render.js " + o.id);
+// Publishes one queue item to the networks it's still missing. Returns false on failure.
+async function publishOne(item, queue, published, o) {
+  if (!item.images || !item.images.length) throw new Error("No images yet. Run: node scripts/social/render.js " + item.id);
   if (item.images.length > 10) throw new Error("Instagram carousels take at most 10 images");
 
-  const published = readJson(PUBLISHED, []);
   let record = published.find((p) => p.id === item.id);
-
-  if (o.updateFb) {
-    if (await updateFacebookText(item, record, env("META_PAGE_ID"), o.dryRun)) writeJson(PUBLISHED, published);
-    return;
-  }
   const networks = ["facebook", "instagram"].filter((n) => (!o.only || o.only === n) && !(record && record[n]));
   const urls = item.images.map((p) => SITE + p);
 
-  console.log(`Post ${item.id} (status: ${item.status})`);
+  console.log(`\nPost ${item.id} (status: ${item.status}${item.scheduledAt ? `, scheduled ${item.scheduledAt}` : ""})`);
   console.log(`Images: ${urls.length} · Networks to publish: ${networks.join(", ") || "none (already published)"}`);
-  if (!networks.length) return;
+  if (!networks.length) return true;
 
   const bad = await checkImages(urls);
   if (bad.length) console.log(`⚠️  Not live on the site yet:\n   ${bad.join("\n   ")}`);
   else console.log("✅ All images are live on polein.com.mx");
 
   if (o.dryRun) {
-    if (networks.includes("facebook")) console.log(`\n── Facebook ──\n${item.facebook.message}`);
-    if (networks.includes("instagram")) console.log(`\n── Instagram ──\n${igCaption(item)}`);
-    console.log("\nDry run: nothing was posted.");
+    if (!o.due) {
+      if (networks.includes("facebook")) console.log(`\n── Facebook ──\n${item.facebook.message}`);
+      if (networks.includes("instagram")) console.log(`\n── Instagram ──\n${igCaption(item)}`);
+    }
+    console.log("Dry run: nothing was posted.");
     if (item.status !== "approved") console.log(`Note: status is "${item.status}"; it must be "approved" to publish.`);
-    return;
+    return true;
   }
 
   if (item.status !== "approved") throw new Error(`Status is "${item.status}". Only "approved" posts are published.`);
@@ -204,7 +204,7 @@ async function main() {
     writeJson(QUEUE, queue);
   };
 
-  let failed = false;
+  let ok = true;
   for (const n of networks) {
     process.stdout.write(`Publishing to ${n}… `);
     try {
@@ -216,12 +216,49 @@ async function main() {
       save(); // after each network, so a later failure never causes a double post
       console.log(`✅ ${record[n].url || record[n].permalink || "done"}`);
     } catch (err) {
-      failed = true;
+      ok = false;
       console.log("❌");
       console.error(`   ${err instanceof GraphError ? `Meta: ${err.message}` : err.message}`);
     }
   }
-  if (failed) process.exitCode = 1;
+  return ok;
+}
+
+async function main() {
+  const o = parseArgs(process.argv.slice(2));
+  loadEnv();
+  const queue = readJson(QUEUE, []);
+  const published = readJson(PUBLISHED, []);
+
+  if (o.due) {
+    // Every approved post whose date has arrived (Guadalajara time), oldest first.
+    const today = o.date || todayMx();
+    const due = queue
+      .filter((q) => q.status === "approved" && q.scheduledAt && q.scheduledAt <= today)
+      .sort((a, b) => a.scheduledAt.localeCompare(b.scheduledAt));
+    const later = queue.filter((q) => q.status === "approved" && q.scheduledAt && q.scheduledAt > today);
+    console.log(`Today (Guadalajara): ${today} · due: ${due.length} · scheduled later: ${later.map((q) => q.scheduledAt).join(", ") || "none"}`);
+    let ok = true;
+    for (const item of due) {
+      try {
+        if (!(await publishOne(item, queue, published, o))) ok = false;
+      } catch (err) {
+        ok = false;
+        console.error(`   ${err.message}`);
+      }
+    }
+    if (!ok) process.exitCode = 1;
+    return;
+  }
+
+  const item = queue.find((q) => q.id === o.id);
+  if (!item) throw new Error(`No post "${o.id}" in social/queue.json`);
+  if (o.updateFb) {
+    const record = published.find((p) => p.id === item.id);
+    if (await updateFacebookText(item, record, env("META_PAGE_ID"), o.dryRun)) writeJson(PUBLISHED, published);
+    return;
+  }
+  if (!(await publishOne(item, queue, published, o))) process.exitCode = 1;
 }
 
 main().catch((err) => {
