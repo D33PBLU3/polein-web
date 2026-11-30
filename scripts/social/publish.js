@@ -17,6 +17,9 @@
 //   node scripts/social/publish.js --id <post-id> --dry-run   # show what would be posted
 //   node scripts/social/publish.js --id <post-id>             # publish
 //     --only facebook|instagram                               # one network only
+//   node scripts/social/publish.js --id <post-id> --update-facebook-text
+//     # replace the text of the already-published Facebook post with
+//     # item.facebook.message (Instagram captions can't be edited by API)
 //
 // Needs META_ACCESS_TOKEN, META_PAGE_ID, META_IG_USER_ID (.env or environment).
 
@@ -39,6 +42,7 @@ function parseArgs(argv) {
     if (argv[i] === "--id") o.id = argv[++i];
     else if (argv[i] === "--only") o.only = argv[++i];
     else if (argv[i] === "--dry-run") o.dryRun = true;
+    else if (argv[i] === "--update-facebook-text") o.updateFb = true;
     else throw new Error(`Unknown option ${argv[i]}`);
   }
   if (!o.id) throw new Error("Usage: node scripts/social/publish.js --id <post-id> [--dry-run] [--only facebook|instagram]");
@@ -64,11 +68,35 @@ async function checkImages(urls) {
   return bad;
 }
 
-async function publishFacebook(item, urls, pageId) {
-  // Posting to a Page needs the Page's own token; the system user token gets it.
+// Posting to a Page needs the Page's own token; the system user token gets it.
+async function pageToken(pageId) {
   const { data: pages = [] } = await graph("/me/accounts", { fields: "id,access_token" });
   const page = pages.find((p) => p.id === pageId);
   if (!page) throw new Error(`polein-bot has no access to Page ${pageId}`);
+  return page;
+}
+
+async function updateFacebookText(item, record, pageId, dryRun) {
+  if (!record || !record.facebook) throw new Error("This post isn't on Facebook yet; publish it first.");
+  const page = await pageToken(pageId);
+  const live = await graph(`/${record.facebook.postId}`, { fields: "message" }, { accessToken: page.access_token });
+  if (live.message === item.facebook.message) {
+    console.log("Facebook text is already up to date.");
+    return false;
+  }
+  console.log(`── Current ──\n${live.message}\n\n── New ──\n${item.facebook.message}`);
+  if (dryRun) {
+    console.log("\nDry run: the Facebook post was not changed.");
+    return false;
+  }
+  await graph(`/${record.facebook.postId}`, { message: item.facebook.message }, { method: "POST", accessToken: page.access_token });
+  record.facebook.textUpdatedAt = new Date().toISOString();
+  console.log(`\n✅ Facebook text updated: ${record.facebook.url}`);
+  return true;
+}
+
+async function publishFacebook(item, urls, pageId) {
+  const page = await pageToken(pageId);
 
   const mediaIds = [];
   for (const url of urls) {
@@ -136,6 +164,11 @@ async function main() {
 
   const published = readJson(PUBLISHED, []);
   let record = published.find((p) => p.id === item.id);
+
+  if (o.updateFb) {
+    if (await updateFacebookText(item, record, env("META_PAGE_ID"), o.dryRun)) writeJson(PUBLISHED, published);
+    return;
+  }
   const networks = ["facebook", "instagram"].filter((n) => (!o.only || o.only === n) && !(record && record[n]));
   const urls = item.images.map((p) => SITE + p);
 

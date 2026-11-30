@@ -1,4 +1,4 @@
-# Publicaciones para revisar (2)
+# Publicaciones para revisar (3)
 
 Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.json`.
 
@@ -10,11 +10,11 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 
 ## 2026-11-27-mantenimiento-eliptica
 
-**Fuente:** [mantenimiento-eliptica](https://polein.com.mx/blog/mantenimiento-eliptica/) · **Modelo:** claude-opus-5-5 (Claude Code, manual)
+**Fuente:** [mantenimiento-eliptica](https://polein.com.mx/blog/mantenimiento-eliptica/) · **Modelo:** claude-opus-5-5 (Claude Code, manual) · **Programada:** 2026-12-01
 
 **Idea:** Por qué rechina una elíptica (puntos de giro resecos) y qué se revisa en su mantenimiento.
 
-### Facebook (131 palabras)
+### Facebook (129 palabras)
 
 > ¿Su elíptica rechina o hace "clac" en cada zancada? No es normal, y casi siempre se corrige fácil si se atiende a tiempo.
 >
@@ -29,7 +29,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 > Frecuencia: cada 2 meses en gimnasio comercial y cada 6 meses en casa con uso frecuente.
 >
 > Lea la guía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-eliptica
-> Agende por WhatsApp: 33 2511 7182
+> Agende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
 
 ### Instagram (108 palabras)
 
@@ -46,7 +46,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 >
 > #mantenimientoeliptica #eliptica #elipticas #mantenimientopreventivo #equipodegimnasio #gimnasio #homegym #reparaciondeequipo #guadalajara #zapopan #jalisco
 
-### Grupos de Facebook — para compartir a mano (82 palabras)
+### Grupos de Facebook — para compartir a mano (81 palabras)
 
 > ¿A alguien le rechina la elíptica en cada zancada? Casi nunca es grave: suele ser que los pernos, bujes o baleros ya están secos.
 >
@@ -56,7 +56,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 >
 > Guía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-eliptica
 >
-> Si alguien necesita revisión, con gusto: WhatsApp 33 2511 7182
+> Si alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
 
 ### Carrusel (6 imágenes)
 
@@ -73,13 +73,13 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 
 ## 2026-11-27-plan-mantenimiento-gimnasio
 
-**Fuente:** [plan-mantenimiento-gimnasio](https://polein.com.mx/blog/plan-mantenimiento-gimnasio/) · **Modelo:** claude-opus-5-5 (Claude Code, manual)
+**Fuente:** [plan-mantenimiento-gimnasio](https://polein.com.mx/blog/plan-mantenimiento-gimnasio/) · **Modelo:** claude-opus-5-5 (Claude Code, manual) · **Programada:** 2026-12-03
 
 **Idea:** Para administradores: cómo un plan preventivo por equipo evita máquinas fuera de servicio.
 
 **Notas para revisar:** Para clientes de negocio. Termina con "Pida un plan" en lugar de "Agende"; si prefiere no ofrecer contratos por redes, cámbielo.
 
-### Facebook (147 palabras)
+### Facebook (145 palabras)
 
 > En un gimnasio, hotel o condominio, una máquina fuera de servicio es un socio molesto, una mala reseña o un residente que pregunta por qué pagó la cuota.
 >
@@ -92,7 +92,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 > 5. Reportes con semáforo por equipo, para decidir qué atender primero y cuándo conviene reemplazar.
 >
 > Lea la guía completa: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio
-> Pida un plan para su gimnasio por WhatsApp: 33 2511 7182
+> Pida un plan para su gimnasio por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
 
 ### Instagram (117 palabras)
 
@@ -111,7 +111,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 >
 > #mantenimientodegimnasio #gimnasio #gimnasios #equipodegimnasio #mantenimientopreventivo #hoteles #condominios #administraciondegimnasios #guadalajara #zapopan #jalisco
 
-### Grupos de Facebook — para compartir a mano (104 palabras)
+### Grupos de Facebook — para compartir a mano (103 palabras)
 
 > Para quienes administran el gimnasio de un condominio, hotel u oficina: un checklist de cinco minutos al abrir detecta la mayoría de los problemas antes de que se conviertan en una reparación.
 >
@@ -121,7 +121,7 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 >
 > Escribimos una guía con frecuencias por tipo de equipo y qué incluir en un plan de mantenimiento: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio
 >
-> Si les sirve, con gusto lo platicamos: WhatsApp 33 2511 7182
+> Si les sirve, con gusto lo platicamos por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
 
 ### Carrusel (7 imágenes)
 
@@ -134,3 +134,64 @@ Revise cada publicación. Para cambiar algo, edite el texto en `social/queue.jso
 | 5 | **Checklist diario de 5 minutos** | Encender cada equipo de cardio, revisar llaves de seguridad y cables, y reportar ruidos nuevos. |
 | 6 | **Reportes con semáforo** | Verde, naranja o rojo por equipo, para saber qué atender primero y cuándo conviene reemplazar. |
 | 7 | **¿Su gimnasio necesita un plan?** | Escríbanos por WhatsApp y armamos uno a la medida de sus equipos. |
+
+---
+
+## 2026-11-30-mantenimiento-bicicleta-spinning
+
+**Fuente:** [mantenimiento-bicicleta-spinning](https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/) · **Modelo:** claude-opus-5-5 (Claude Code, manual) · **Programada:** 2026-12-05
+
+**Idea:** Señales y cuidados de las bicicletas de spinning, con un antes y después real.
+
+### Facebook (125 palabras)
+
+> ¿Su bicicleta de spinning rechina al pedalear o se siente "frenada" aunque la resistencia esté al mínimo? Las fallas avisan antes de llegar.
+>
+> Lo que más encontramos en bicicletas:
+> - Guías del asiento y del manubrio sin lubricación, tan duras que ya no se pueden ajustar.
+> - Bandas resecas que rechinan y terminan rompiéndose: es la refacción que más cambiamos.
+> - Pedales con juego que, si se siguen usando, barren la rosca de la biela.
+>
+> Un consejo para salones de spinning: no deje la resistencia al máximo al terminar la clase. Mantiene presionada la zapata y la deforma.
+>
+> Frecuencia: cada 1 a 2 meses con clases diarias y cada 6 meses en casa con uso frecuente.
+>
+> Lea la guía completa: https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning
+> Agende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
+
+### Instagram (108 palabras)
+
+> ¿Su bici de spinning rechina? Es su forma de avisarle que algo se está secando o desgastando.
+>
+> Señales de que ya necesita servicio: rechina al pedalear o al cambiar la resistencia, el asiento o el manubrio se mueven, los pedales hacen "clic" en cada vuelta o el freno de emergencia no detiene el volante con firmeza.
+>
+> En cada mantenimiento limpiamos el sudor de las zonas que no se ven, lubricamos las guías y revisamos banda o cadena, resistencia, pedales y baleros.
+>
+> Tip: al terminar, no deje la resistencia al máximo; deforma la zapata.
+>
+> Guía completa en nuestro sitio (enlace en el perfil).
+> Agende por WhatsApp: 33 2511 7182
+>
+> #mantenimientobicicleta #spinning #bicicletadespinning #indoorcycling #mantenimientopreventivo #equipodegimnasio #gimnasio #homegym #guadalajara #zapopan #jalisco
+
+### Grupos de Facebook — para compartir a mano (86 palabras)
+
+> Un tip para quien tenga bicicleta de spinning en casa o dé clases: al terminar, no deje la resistencia al máximo. Mantiene presionada la zapata y la termina deformando.
+>
+> Otras cosas que vemos mucho en Polein: guías del asiento tan secas que ya no se pueden ajustar, y pedales flojos que, si se siguen usando, barren la rosca de la biela. Con uso frecuente en casa, lo ideal es una revisión cada 6 meses.
+>
+> Guía completa: https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning
+>
+> Si alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein
+
+### Carrusel (7 imágenes)
+
+| # | Título | Texto |
+|---|---|---|
+| 1 | **¿Por qué rechina su bici de spinning?** | Lo que revisamos en cada servicio y cada cuánto hacerlo. |
+| 2 | **Guías bien lubricadas** | Las guías del asiento y del manubrio se endurecen y se traban si nadie las lubrica. |
+| 3 | **Banda o cadena** | Una banda reseca rechina y termina rompiéndose. Es la refacción que más cambiamos en bicicletas. |
+| 4 | **Pedales sin juego** | Un pedal flojo que se sigue usando barre la rosca de la biela, y la reparación crece. |
+| 5 | **¿Cada cuánto?** | Salón con clases diarias: cada 1 a 2 meses. En casa con uso frecuente: cada 6 meses. |
+| 6 | **Resistencia al mínimo al terminar** | Dejarla al máximo mantiene presionada la zapata y la deforma. |
+| 7 | **¿Su bicicleta necesita servicio?** | Escríbanos por WhatsApp y agende su mantenimiento. |

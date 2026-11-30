@@ -21,7 +21,7 @@ Cada solicitud trae una fuente (normalmente un artículo del blog de Polein). Co
 
 - 80–180 palabras. Primera línea que enganche (una pregunta o una señal de falla que el lector reconozca).
 - 2–4 párrafos cortos o una lista breve con lo más útil de la fuente.
-- Termine invitando a leer la guía completa con la frase exacta `Lea la guía completa: {URL}` (el sistema reemplaza `{URL}` por el enlace del artículo) y luego el WhatsApp.
+- Termine invitando a leer la guía completa con la frase exacta `Lea la guía completa: {URL}` (el sistema reemplaza `{URL}` por el enlace del artículo) y, en la línea siguiente, el WhatsApp como enlace: por ejemplo `Agende por WhatsApp: {WHATSAPP}` (el sistema reemplaza `{WHATSAPP}` por un enlace que abre el chat). En Facebook no escriba el número, use `{WHATSAPP}`.
 - Sin hashtags o máximo 3 al final.
 
 ## Instagram (`instagram.caption` y `instagram.hashtags`)
@@ -46,7 +46,7 @@ Versión para que una persona de Polein la comparta a mano en grupos locales (ve
 
 - 60–120 palabras, tono de conversación entre vecinos, en primera persona del plural ("en Polein vemos mucho…"). Nada de "¡contrátenos!" ni lenguaje de anuncio.
 - Empiece con un consejo útil o una pregunta, dé 2–3 datos prácticos de la fuente, y al final mencione con naturalidad que la guía completa está en el blog: `Guía completa: {URL}` (el sistema reemplaza `{URL}`).
-- Puede cerrar con una línea breve como "Si alguien necesita revisión, con gusto: WhatsApp 33 2511 7182", sin presionar.
+- Puede cerrar con una línea breve como "Si alguien necesita revisión, con gusto por WhatsApp: {WHATSAPP}", sin presionar.
 - Sin hashtags y máximo 1 emoji.
 
 ## Otros campos

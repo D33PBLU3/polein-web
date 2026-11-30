@@ -99,6 +99,14 @@ function htmlToText(html) {
     .trim();
 }
 
+// Clickable WhatsApp link for Facebook (posts and groups): opens a chat with
+// "Hola Polein" typed. Instagram captions can't have links, so they keep the number.
+function whatsappLink() {
+  const data = readJson(path.join(ROOT, "src/data/data.json"));
+  const base = (data.Contact.youtube || "").split("?")[0]; // legacy key: holds the wa.me link
+  return `${base}?text=${encodeURIComponent("Hola Polein")}`;
+}
+
 function articleUrl(slug) {
   return `${SITE}/blog/${slug}/`;
 }
@@ -217,6 +225,7 @@ function finalize(post, result, opts, usage, servedBy) {
   const date = new Date().toISOString().slice(0, 10);
   // UTM tags so GA4 shows which visits came from Facebook posts.
   const link = `${articleUrl(post.slug)}?utm_source=facebook&utm_medium=social&utm_campaign=${post.slug}`;
+  const wa = whatsappLink();
   const groupLink = `${articleUrl(post.slug)}?utm_source=facebook-grupos&utm_medium=social&utm_campaign=${post.slug}`;
   const hashtags = [...new Set(result.instagram.hashtags.map((h) => h.replace(/^#/, "").trim().toLowerCase()))].filter(Boolean);
 
@@ -229,10 +238,10 @@ function finalize(post, result, opts, usage, servedBy) {
     effort: opts.effort,
     scheduledAt: null,
     hook: result.hook,
-    facebook: { message: result.facebook.message.replace(/\{URL\}/g, link), link },
+    facebook: { message: result.facebook.message.replace(/\{URL\}/g, link).replace(/\{WHATSAPP\}/g, wa), link },
     instagram: { caption: result.instagram.caption, hashtags },
     // Shared by hand in Facebook groups (the Groups API no longer exists).
-    group: { message: result.group.message.replace(/\{URL\}/g, groupLink), link: groupLink },
+    group: { message: result.group.message.replace(/\{URL\}/g, groupLink).replace(/\{WHATSAPP\}/g, wa), link: groupLink },
     slides: result.slides,
     reviewNotes: result.review_notes,
     warnings: [],
@@ -260,10 +269,12 @@ function checkDraft(item) {
   if (/https?:\/\/|www\.|\.com/i.test(ig)) w.push("Instagram: caption contains a URL (not clickable there)");
   if (/\$\s?\d|\bMXN\b|\bpesos\b|\bprecio/i.test(all)) w.push("Mentions a price or money");
   if (/descuento|promoci[oó]n|gratis|% de/i.test(all)) w.push("Mentions a discount/promotion — confirm it's real");
-  if (!/2511\s?7182|25117182/.test(fb)) w.push("Facebook: WhatsApp number missing");
+  if (!fb.includes("wa.me/")) w.push("Facebook: WhatsApp link missing");
+  if (/\{(URL|WHATSAPP)\}/.test(all + (item.group ? item.group.message : ""))) w.push("A {URL}/{WHATSAPP} placeholder was not replaced");
   if (!/2511\s?7182|25117182/.test(ig)) w.push("Instagram: WhatsApp number missing");
   if (item.group) {
     if (!item.group.message.includes(item.source.url)) w.push("Group version: the article link is missing");
+    if (!item.group.message.includes("wa.me/")) w.push("Group version: WhatsApp link missing");
     if (/#\w/.test(item.group.message)) w.push("Group version has hashtags (looks like an ad in groups)");
     if (words(item.group.message) > 150) w.push(`Group version is long (${words(item.group.message)} words)`);
   }
@@ -389,4 +400,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { htmlToText, buildUserPrompt, buildSystemPrompt, finalize, checkDraft, cost };
+module.exports = { whatsappLink, htmlToText, buildUserPrompt, buildSystemPrompt, finalize, checkDraft, cost };

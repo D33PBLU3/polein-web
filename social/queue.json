@@ -13,7 +13,7 @@
     "scheduledAt": null,
     "hook": "Las señales de que una caminadora ya necesita servicio y qué incluye un mantenimiento preventivo.",
     "facebook": {
-      "message": "¿Su caminadora patina, se jalonea al pisar o hace un zumbido nuevo al subir la velocidad? Son señales de que ya le toca mantenimiento.\n\nUn preventivo bien hecho no es solo pasarle un trapo. En cada visita nuestros técnicos:\n- Aspiran el compartimento del motor: el polvo se calienta junto a la electrónica.\n- Lubrican banda y tabla, solo en los modelos que lo requieren.\n- Ajustan la tensión y centran la banda.\n- Revisan la banda del rodillo motor, la inclinación y el paro de emergencia.\n\n¿Cada cuánto? En gimnasios con mucha afluencia, cada 1 a 2 meses. En casa, con uso de 3 a 5 veces por semana, cada 6 meses.\n\nUn consejo: nunca use grasa, aceite ni WD-40 en la banda. Es uno de los daños que más vemos.\n\nLea la guía completa: https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora\nAgende su mantenimiento por WhatsApp: 33 2511 7182",
+      "message": "¿Su caminadora patina, se jalonea al pisar o hace un zumbido nuevo al subir la velocidad? Son señales de que ya le toca mantenimiento.\n\nUn preventivo bien hecho no es solo pasarle un trapo. En cada visita nuestros técnicos:\n- Aspiran el compartimento del motor: el polvo se calienta junto a la electrónica.\n- Lubrican banda y tabla, solo en los modelos que lo requieren.\n- Ajustan la tensión y centran la banda.\n- Revisan la banda del rodillo motor, la inclinación y el paro de emergencia.\n\n¿Cada cuánto? En gimnasios con mucha afluencia, cada 1 a 2 meses. En casa, con uso de 3 a 5 veces por semana, cada 6 meses.\n\nUn consejo: nunca use grasa, aceite ni WD-40 en la banda. Es uno de los daños que más vemos.\n\nLea la guía completa: https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora\nAgende su mantenimiento por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora"
     },
     "instagram": {
@@ -81,7 +81,7 @@
     ],
     "approvedAt": "2026-11-28T00:57:06.994Z",
     "group": {
-      "message": "Un consejo para quien tenga caminadora en casa o en el gimnasio del condominio: nunca le ponga grasa, aceite ni WD-40 a la banda. En Polein es uno de los daños que más vemos.\n\nOtras señales de que ya le toca servicio: la banda patina o se jalonea al pisar, hace un zumbido nuevo al subir la velocidad o huele a quemado. Con uso de 3 a 5 veces por semana, lo recomendable es un mantenimiento cada 6 meses.\n\nEscribimos una guía con todo lo que incluye un preventivo: https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora\n\nSi alguien necesita revisión, con gusto: WhatsApp 33 2511 7182",
+      "message": "Un consejo para quien tenga caminadora en casa o en el gimnasio del condominio: nunca le ponga grasa, aceite ni WD-40 a la banda. En Polein es uno de los daños que más vemos.\n\nOtras señales de que ya le toca servicio: la banda patina o se jalonea al pisar, hace un zumbido nuevo al subir la velocidad o huele a quemado. Con uso de 3 a 5 veces por semana, lo recomendable es un mantenimiento cada 6 meses.\n\nEscribimos una guía con todo lo que incluye un preventivo: https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/mantenimiento-preventivo-caminadora/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-preventivo-caminadora"
     }
   },
@@ -96,10 +96,10 @@
     "createdAt": "2026-11-27T23:26:11.486Z",
     "model": "claude-opus-5-5 (Claude Code, manual)",
     "effort": null,
-    "scheduledAt": null,
+    "scheduledAt": "2026-12-01",
     "hook": "Por qué rechina una elíptica (puntos de giro resecos) y qué se revisa en su mantenimiento.",
     "facebook": {
-      "message": "¿Su elíptica rechina o hace \"clac\" en cada zancada? No es normal, y casi siempre se corrige fácil si se atiende a tiempo.\n\nLa elíptica no tiene motor que empuje una banda, pero sí decenas de puntos de giro: pernos, bujes, baleros y ruedas que cargan el peso del usuario en cada paso. Cuando se resecan, rechina, toma juego y termina rompiendo piezas.\n\nEn cada mantenimiento:\n- Limpiamos rieles, ruedas y pedales.\n- Lubricamos pernos, bujes y baleros con el producto adecuado para cada uno.\n- Ajustamos bandas y revisamos la tornillería de los brazos.\n- Probamos la resistencia, la consola y la batería.\n\nFrecuencia: cada 2 meses en gimnasio comercial y cada 6 meses en casa con uso frecuente.\n\nLea la guía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-eliptica\nAgende por WhatsApp: 33 2511 7182",
+      "message": "¿Su elíptica rechina o hace \"clac\" en cada zancada? No es normal, y casi siempre se corrige fácil si se atiende a tiempo.\n\nLa elíptica no tiene motor que empuje una banda, pero sí decenas de puntos de giro: pernos, bujes, baleros y ruedas que cargan el peso del usuario en cada paso. Cuando se resecan, rechina, toma juego y termina rompiendo piezas.\n\nEn cada mantenimiento:\n- Limpiamos rieles, ruedas y pedales.\n- Lubricamos pernos, bujes y baleros con el producto adecuado para cada uno.\n- Ajustamos bandas y revisamos la tornillería de los brazos.\n- Probamos la resistencia, la consola y la batería.\n\nFrecuencia: cada 2 meses en gimnasio comercial y cada 6 meses en casa con uso frecuente.\n\nLea la guía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-eliptica\nAgende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-eliptica"
     },
     "instagram": {
@@ -147,9 +147,23 @@
     "reviewNotes": "",
     "warnings": [],
     "group": {
-      "message": "¿A alguien le rechina la elíptica en cada zancada? Casi nunca es grave: suele ser que los pernos, bujes o baleros ya están secos.\n\nDos datos que ayudan: no use WD-40 en pernos ni bujes, porque quita la lubricación que sí necesitan; y si aparece polvo negro debajo de la máquina, normalmente es una banda reseca.\n\nEn casa con uso frecuente, lo ideal es darle mantenimiento cada 6 meses.\n\nGuía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-eliptica\n\nSi alguien necesita revisión, con gusto: WhatsApp 33 2511 7182",
+      "message": "¿A alguien le rechina la elíptica en cada zancada? Casi nunca es grave: suele ser que los pernos, bujes o baleros ya están secos.\n\nDos datos que ayudan: no use WD-40 en pernos ni bujes, porque quita la lubricación que sí necesitan; y si aparece polvo negro debajo de la máquina, normalmente es una banda reseca.\n\nEn casa con uso frecuente, lo ideal es darle mantenimiento cada 6 meses.\n\nGuía completa: https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-eliptica\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/mantenimiento-eliptica/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-eliptica"
-    }
+    },
+    "beforeAfter": {
+      "before": "social/photos/eliptica-1-antes.jpg",
+      "after": "social/photos/eliptica-1-despues.jpg",
+      "title": "Así queda después del servicio"
+    },
+    "images": [
+      "/social/2026-11-27-mantenimiento-eliptica/01.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/02.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/03.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/04.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/05.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/06.jpg",
+      "/social/2026-11-27-mantenimiento-eliptica/07.jpg"
+    ]
   },
   {
     "id": "2026-11-27-plan-mantenimiento-gimnasio",
@@ -162,10 +176,10 @@
     "createdAt": "2026-11-27T23:26:11.486Z",
     "model": "claude-opus-5-5 (Claude Code, manual)",
     "effort": null,
-    "scheduledAt": null,
+    "scheduledAt": "2026-12-03",
     "hook": "Para administradores: cómo un plan preventivo por equipo evita máquinas fuera de servicio.",
     "facebook": {
-      "message": "En un gimnasio, hotel o condominio, una máquina fuera de servicio es un socio molesto, una mala reseña o un residente que pregunta por qué pagó la cuota.\n\nLa forma más económica de evitarlo es dejar de reaccionar a las fallas y trabajar con un plan de mantenimiento preventivo. Así lo armamos:\n\n1. Inventario por equipo, con un código QR en cada máquina para consultar su historial.\n2. Frecuencias según el tipo de equipo: caminadoras cada 1 a 2 meses; elípticas, bicicletas y equipo de fuerza cada 2 a 3 meses.\n3. Revisión de cables y poleas en cada visita, porque son una pieza de seguridad.\n4. Un checklist diario de cinco minutos para su personal.\n5. Reportes con semáforo por equipo, para decidir qué atender primero y cuándo conviene reemplazar.\n\nLea la guía completa: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio\nPida un plan para su gimnasio por WhatsApp: 33 2511 7182",
+      "message": "En un gimnasio, hotel o condominio, una máquina fuera de servicio es un socio molesto, una mala reseña o un residente que pregunta por qué pagó la cuota.\n\nLa forma más económica de evitarlo es dejar de reaccionar a las fallas y trabajar con un plan de mantenimiento preventivo. Así lo armamos:\n\n1. Inventario por equipo, con un código QR en cada máquina para consultar su historial.\n2. Frecuencias según el tipo de equipo: caminadoras cada 1 a 2 meses; elípticas, bicicletas y equipo de fuerza cada 2 a 3 meses.\n3. Revisión de cables y poleas en cada visita, porque son una pieza de seguridad.\n4. Un checklist diario de cinco minutos para su personal.\n5. Reportes con semáforo por equipo, para decidir qué atender primero y cuándo conviene reemplazar.\n\nLea la guía completa: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio\nPida un plan para su gimnasio por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio"
     },
     "instagram": {
@@ -217,8 +231,102 @@
     "reviewNotes": "Para clientes de negocio. Termina con \"Pida un plan\" en lugar de \"Agende\"; si prefiere no ofrecer contratos por redes, cámbielo.",
     "warnings": [],
     "group": {
-      "message": "Para quienes administran el gimnasio de un condominio, hotel u oficina: un checklist de cinco minutos al abrir detecta la mayoría de los problemas antes de que se conviertan en una reparación.\n\n- Encender cada equipo de cardio y probarlo unos segundos.\n- Revisar que las llaves de seguridad y los paros de emergencia estén en su lugar.\n- Revisar los cables de los equipos de fuerza y retirar de uso cualquiera con hilos expuestos.\n\nEscribimos una guía con frecuencias por tipo de equipo y qué incluir en un plan de mantenimiento: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio\n\nSi les sirve, con gusto lo platicamos: WhatsApp 33 2511 7182",
+      "message": "Para quienes administran el gimnasio de un condominio, hotel u oficina: un checklist de cinco minutos al abrir detecta la mayoría de los problemas antes de que se conviertan en una reparación.\n\n- Encender cada equipo de cardio y probarlo unos segundos.\n- Revisar que las llaves de seguridad y los paros de emergencia estén en su lugar.\n- Revisar los cables de los equipos de fuerza y retirar de uso cualquiera con hilos expuestos.\n\nEscribimos una guía con frecuencias por tipo de equipo y qué incluir en un plan de mantenimiento: https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio\n\nSi les sirve, con gusto lo platicamos por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
       "link": "https://polein.com.mx/blog/plan-mantenimiento-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=plan-mantenimiento-gimnasio"
-    }
+    },
+    "images": [
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/01.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/02.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/03.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/04.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/05.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/06.jpg",
+      "/social/2026-11-27-plan-mantenimiento-gimnasio/07.jpg"
+    ]
+  },
+  {
+    "id": "2026-11-30-mantenimiento-bicicleta-spinning",
+    "status": "draft",
+    "source": {
+      "type": "blog",
+      "slug": "mantenimiento-bicicleta-spinning",
+      "url": "https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/"
+    },
+    "createdAt": "2026-11-30T16:36:33.606Z",
+    "model": "claude-opus-5-5 (Claude Code, manual)",
+    "effort": null,
+    "scheduledAt": "2026-12-05",
+    "hook": "Señales y cuidados de las bicicletas de spinning, con un antes y después real.",
+    "facebook": {
+      "message": "¿Su bicicleta de spinning rechina al pedalear o se siente \"frenada\" aunque la resistencia esté al mínimo? Las fallas avisan antes de llegar.\n\nLo que más encontramos en bicicletas:\n- Guías del asiento y del manubrio sin lubricación, tan duras que ya no se pueden ajustar.\n- Bandas resecas que rechinan y terminan rompiéndose: es la refacción que más cambiamos.\n- Pedales con juego que, si se siguen usando, barren la rosca de la biela.\n\nUn consejo para salones de spinning: no deje la resistencia al máximo al terminar la clase. Mantiene presionada la zapata y la deforma.\n\nFrecuencia: cada 1 a 2 meses con clases diarias y cada 6 meses en casa con uso frecuente.\n\nLea la guía completa: https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning\nAgende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning"
+    },
+    "instagram": {
+      "caption": "¿Su bici de spinning rechina? Es su forma de avisarle que algo se está secando o desgastando.\n\nSeñales de que ya necesita servicio: rechina al pedalear o al cambiar la resistencia, el asiento o el manubrio se mueven, los pedales hacen \"clic\" en cada vuelta o el freno de emergencia no detiene el volante con firmeza.\n\nEn cada mantenimiento limpiamos el sudor de las zonas que no se ven, lubricamos las guías y revisamos banda o cadena, resistencia, pedales y baleros.\n\nTip: al terminar, no deje la resistencia al máximo; deforma la zapata.\n\nGuía completa en nuestro sitio (enlace en el perfil).\nAgende por WhatsApp: 33 2511 7182",
+      "hashtags": [
+        "mantenimientobicicleta",
+        "spinning",
+        "bicicletadespinning",
+        "indoorcycling",
+        "mantenimientopreventivo",
+        "equipodegimnasio",
+        "gimnasio",
+        "homegym",
+        "guadalajara",
+        "zapopan",
+        "jalisco"
+      ]
+    },
+    "group": {
+      "message": "Un tip para quien tenga bicicleta de spinning en casa o dé clases: al terminar, no deje la resistencia al máximo. Mantiene presionada la zapata y la termina deformando.\n\nOtras cosas que vemos mucho en Polein: guías del asiento tan secas que ya no se pueden ajustar, y pedales flojos que, si se siguen usando, barren la rosca de la biela. Con uso frecuente en casa, lo ideal es una revisión cada 6 meses.\n\nGuía completa: https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/mantenimiento-bicicleta-spinning/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=mantenimiento-bicicleta-spinning"
+    },
+    "slides": [
+      {
+        "title": "¿Por qué rechina su bici de spinning?",
+        "body": "Lo que revisamos en cada servicio y cada cuánto hacerlo."
+      },
+      {
+        "title": "Guías bien lubricadas",
+        "body": "Las guías del asiento y del manubrio se endurecen y se traban si nadie las lubrica."
+      },
+      {
+        "title": "Banda o cadena",
+        "body": "Una banda reseca rechina y termina rompiéndose. Es la refacción que más cambiamos en bicicletas."
+      },
+      {
+        "title": "Pedales sin juego",
+        "body": "Un pedal flojo que se sigue usando barre la rosca de la biela, y la reparación crece."
+      },
+      {
+        "title": "¿Cada cuánto?",
+        "body": "Salón con clases diarias: cada 1 a 2 meses. En casa con uso frecuente: cada 6 meses."
+      },
+      {
+        "title": "Resistencia al mínimo al terminar",
+        "body": "Dejarla al máximo mantiene presionada la zapata y la deforma."
+      },
+      {
+        "title": "¿Su bicicleta necesita servicio?",
+        "body": "Escríbanos por WhatsApp y agende su mantenimiento."
+      }
+    ],
+    "reviewNotes": "",
+    "warnings": [],
+    "beforeAfter": {
+      "before": "social/photos/bicicleta-1-antes.jpg",
+      "after": "social/photos/bicicleta-1-despues.jpg",
+      "title": "Así queda después del servicio"
+    },
+    "images": [
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/01.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/02.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/03.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/04.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/05.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/06.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/07.jpg",
+      "/social/2026-11-30-mantenimiento-bicicleta-spinning/08.jpg"
+    ]
   }
 ]
