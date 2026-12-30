@@ -331,5 +331,247 @@
       "/social/2026-11-30-mantenimiento-bicicleta-spinning/08.jpg"
     ],
     "approvedAt": "2026-11-30T16:52:02.115Z"
+  },
+  {
+    "id": "2026-12-30-lubricar-banda-caminadora",
+    "status": "approved",
+    "source": {
+      "type": "blog",
+      "slug": "lubricar-banda-caminadora",
+      "url": "https://polein.com.mx/blog/lubricar-banda-caminadora/"
+    },
+    "createdAt": "2026-12-30T16:10:00.000Z",
+    "model": "claude-sonnet-5-5 (Claude, manual)",
+    "effort": null,
+    "scheduledAt": "2026-12-30",
+    "hook": "Qué lubricante usar en la banda de la caminadora, cuándo no hacerlo y lo que nunca debe usar.",
+    "facebook": {
+      "message": "¿Lubricó su caminadora con grasa, aceite o WD-40? Es el error que más encontramos, y daña la banda en lugar de protegerla.\n\nLo que conviene saber:\n- No todas se lubrican. Muchas caminadoras de gimnasio traen la tabla encerada de fábrica y agregar lubricante hace que la banda patine. Revise el manual.\n- Si su modelo sí lo requiere, use silicón 100 % especial para caminadoras. Nunca grasa, aceite de cocina ni aerosoles.\n- Con uso frecuente en casa: cada 3 meses o cada 40 a 50 horas. En gimnasios, en cada mantenimiento preventivo.\n\n¿Por qué importa? Con más fricción el motor trabaja de más, se calienta y puede dañar la tarjeta de control.\n\nLea la guía completa: https://polein.com.mx/blog/lubricar-banda-caminadora/?utm_source=facebook&utm_medium=social&utm_campaign=lubricar-banda-caminadora\nAgende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/lubricar-banda-caminadora/?utm_source=facebook&utm_medium=social&utm_campaign=lubricar-banda-caminadora"
+    },
+    "instagram": {
+      "caption": "Lo que más encontramos en caminadoras con problemas: la banda lubricada con grasa, aceite o WD-40.\n\nNinguno sirve. La grasa atrapa polvo y crea más fricción; los aerosoles resecan o deforman la banda.\n\nAntes de lubricar, confirme que su modelo lo necesita: muchas caminadoras de gimnasio traen la tabla encerada de fábrica y no deben recibir lubricante. Si sí lo requiere, use silicón 100 % especial para caminadoras.\n\nCon uso frecuente en casa: cada 3 meses o cada 40 a 50 horas.\n\nSi ya lubricó y la banda se sigue frenando o el motor se calienta, el problema es otro y hay que revisarlo.\n\nGuía completa en nuestro sitio (enlace en el perfil).\nAgende por WhatsApp: 33 2511 7182",
+      "hashtags": [
+        "mantenimientocaminadora",
+        "caminadora",
+        "lubricarcaminadora",
+        "bandadecaminadora",
+        "caminadoras",
+        "equipodegimnasio",
+        "homegym",
+        "reparaciondecaminadoras",
+        "mantenimientopreventivo",
+        "guadalajara",
+        "zapopan",
+        "jalisco"
+      ]
+    },
+    "group": {
+      "message": "Un dato para quien tiene caminadora en casa: no le ponga grasa, aceite ni WD-40 a la banda. En Polein lo vemos seguido y suele terminar en una banda dañada.\n\nSi su modelo lleva lubricante, debe ser silicón 100 % especial para caminadoras. Y ojo: algunas, sobre todo de gimnasio, vienen con la tabla encerada de fábrica y no deben lubricarse; ahí el lubricante hace que la banda patine. Lo mejor es revisar el manual.\n\nCon uso frecuente en casa, la referencia es cada 3 meses o cada 40 a 50 horas.\n\nGuía completa: https://polein.com.mx/blog/lubricar-banda-caminadora/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=lubricar-banda-caminadora\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/lubricar-banda-caminadora/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=lubricar-banda-caminadora"
+    },
+    "slides": [
+      {
+        "title": "Lubricar su caminadora: lo que sí y no",
+        "body": "Evite el error más común y cuide su banda y su motor."
+      },
+      {
+        "title": "¿Por qué lubricar?",
+        "body": "Con más fricción el motor se calienta y puede dañar la tarjeta de control."
+      },
+      {
+        "title": "Primero revise su modelo",
+        "body": "Muchas caminadoras de gimnasio traen la tabla encerada y no deben lubricarse."
+      },
+      {
+        "title": "Silicón 100 % para caminadoras",
+        "body": "Siga la cantidad que indica el fabricante. Más no es mejor."
+      },
+      {
+        "title": "Nunca use esto",
+        "body": "Grasa, WD-40, aceite de motor o de cocina, ni aerosoles multiusos."
+      },
+      {
+        "title": "¿Cada cuánto?",
+        "body": "En casa con uso frecuente, cada 3 meses o 40 a 50 horas. En gimnasios, en cada mantenimiento preventivo."
+      },
+      {
+        "title": "¿Su caminadora necesita servicio?",
+        "body": "Escríbanos por WhatsApp y agende su mantenimiento."
+      }
+    ],
+    "reviewNotes": "",
+    "warnings": [],
+    "approvedAt": "2026-12-30T17:05:00.000Z",
+    "images": [
+      "/social/2026-12-30-lubricar-banda-caminadora/01.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/02.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/03.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/04.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/05.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/06.jpg",
+      "/social/2026-12-30-lubricar-banda-caminadora/07.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-30-eliptica-hace-ruido",
+    "status": "approved",
+    "source": {
+      "type": "blog",
+      "slug": "eliptica-hace-ruido",
+      "url": "https://polein.com.mx/blog/eliptica-hace-ruido/"
+    },
+    "createdAt": "2026-12-30T16:10:00.000Z",
+    "model": "claude-sonnet-5-5 (Claude, manual)",
+    "effort": null,
+    "scheduledAt": "2026-12-31",
+    "hook": "Qué significa cada ruido de la elíptica y qué pieza suele fallar.",
+    "facebook": {
+      "message": "¿Su elíptica rechina, golpetea o suelta polvo negro? Cada ruido apunta a una pieza distinta:\n\n- Rechinido en cada zancada: lo más común son pernos o bujes secos. Se corrige limpiando y lubricando; si ya hay juego, se cambian.\n- \"Clac\" o golpeteo: tornillo flojo, perno desgastado o balero dañado.\n- Zumbido áspero que aumenta al pedalear: baleros.\n- Polvo negro: normalmente es desgaste de la banda de transmisión o de las llantas de los rieles.\n\nSi al mover el brazo con la mano siente juego, no espere: un perno con juego termina dañando la pieza donde va alojado y la reparación se vuelve mayor.\n\nLea la guía completa: https://polein.com.mx/blog/eliptica-hace-ruido/?utm_source=facebook&utm_medium=social&utm_campaign=eliptica-hace-ruido\nAgende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/eliptica-hace-ruido/?utm_source=facebook&utm_medium=social&utm_campaign=eliptica-hace-ruido"
+    },
+    "instagram": {
+      "caption": "Su elíptica le avisa con ruido antes de fallar. ¿Qué le está diciendo?\n\nRechinido: pernos o bujes secos.\nGolpeteo: tornillo flojo, perno o balero gastado.\nZumbido áspero: baleros.\nPolvo negro: banda de transmisión o llantas de los rieles desgastadas.\n\nY si al mover el brazo con la mano siente juego, revíselo pronto: se resuelve fácil al principio y se complica si se deja avanzar.\n\nCasi todos estos ruidos se evitan con lubricación periódica y ajuste de bandas y tornillería.\n\nGuía completa en nuestro sitio (enlace en el perfil).\nAgende por WhatsApp: 33 2511 7182",
+      "hashtags": [
+        "mantenimientoeliptica",
+        "eliptica",
+        "elipticas",
+        "ruidoeliptica",
+        "reparaciondeelipticas",
+        "equipodegimnasio",
+        "gimnasio",
+        "homegym",
+        "mantenimientopreventivo",
+        "guadalajara",
+        "zapopan",
+        "jalisco"
+      ]
+    },
+    "group": {
+      "message": "Si su elíptica rechina, lo más común son pernos o bujes secos en los brazos; con limpiar y lubricar suele quedar. Pero si además siente juego al mover el brazo con la mano, ya hay piezas gastadas y conviene revisarlas pronto: un perno con juego termina dañando la pieza donde se aloja.\n\nOtros dos que vemos en Polein: un golpeteo suele ser un tornillo flojo o un balero dañado, y el polvo negro debajo de la máquina normalmente es desgaste de la banda de transmisión o de las llantas de los rieles.\n\nGuía completa: https://polein.com.mx/blog/eliptica-hace-ruido/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=eliptica-hace-ruido\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/eliptica-hace-ruido/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=eliptica-hace-ruido"
+    },
+    "slides": [
+      {
+        "title": "¿Qué ruido hace su elíptica?",
+        "body": "Cada sonido apunta a una pieza distinta."
+      },
+      {
+        "title": "Rechinido en cada zancada",
+        "body": "Pernos o bujes secos. Se limpia y se lubrica; si hay juego, se cambia el buje."
+      },
+      {
+        "title": "Golpeteo o clac",
+        "body": "Tornillo flojo, perno desgastado o balero dañado. Conviene revisarlo pronto."
+      },
+      {
+        "title": "Zumbido que sube al pedalear",
+        "body": "Suele ser un balero del eje central o del alternador."
+      },
+      {
+        "title": "Polvo negro debajo",
+        "body": "Es desgaste de hule: banda de transmisión o llantas de los rieles."
+      },
+      {
+        "title": "Juego en brazos o pedales",
+        "body": "Si el brazo se mueve de lado, hay bujes o pernos gastados. Revíselo pronto."
+      },
+      {
+        "title": "¿Su elíptica necesita servicio?",
+        "body": "Escríbanos por WhatsApp y agende su revisión."
+      }
+    ],
+    "reviewNotes": "",
+    "warnings": [],
+    "approvedAt": "2026-12-30T17:05:00.000Z",
+    "images": [
+      "/social/2026-12-30-eliptica-hace-ruido/01.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/02.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/03.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/04.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/05.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/06.jpg",
+      "/social/2026-12-30-eliptica-hace-ruido/07.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-30-cambio-cable-gimnasio",
+    "status": "approved",
+    "source": {
+      "type": "blog",
+      "slug": "cambio-cable-gimnasio",
+      "url": "https://polein.com.mx/blog/cambio-cable-gimnasio/"
+    },
+    "createdAt": "2026-12-30T16:10:00.000Z",
+    "model": "claude-sonnet-5-5 (Claude, manual)",
+    "effort": null,
+    "scheduledAt": "2027-01-01",
+    "hook": "Señales de que el cable de una multiestación o polea ya debe cambiarse.",
+    "facebook": {
+      "message": "En un gimnasio, el cable de una multiestación o polea sostiene la carga entre el usuario y la pila de placas. Es una pieza de desgaste y de seguridad, y conviene revisarla antes de que falle.\n\nSeñales de que hay que cambiarlo:\n- Recubrimiento agrietado, cortado o abultado.\n- Cable aplastado, doblado o con \"codos\".\n- Grapas flojas, guardacabo deformado o bola tope quebrada.\n- Selector que no entra en las placas o pila que no regresa completa.\n\nSi ve hilos de acero expuestos, retire el equipo de uso y colóquele un aviso: un cable deshilachado puede romperse con carga.\n\nRecomendamos revisarlo en cada mantenimiento preventivo, cada 2 a 3 meses en gimnasios.\n\nLea la guía completa: https://polein.com.mx/blog/cambio-cable-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=cambio-cable-gimnasio\nAgende por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/cambio-cable-gimnasio/?utm_source=facebook&utm_medium=social&utm_campaign=cambio-cable-gimnasio"
+    },
+    "instagram": {
+      "caption": "Un cable de gimnasio deshilachado no es un detalle: puede romperse con carga.\n\nRecorra cada cable de punta a punta y busque:\nRecubrimiento agrietado o abultado.\nCable aplastado o con codos.\nGrapas flojas o guardacabo deformado.\nSelector que no entra o pila que no regresa completa.\n\nSi ve hilos de acero expuestos, retire el equipo de uso hasta que se cambie el cable.\n\nLo revisamos en cada mantenimiento preventivo: cada 2 a 3 meses en gimnasios.\n\nGuía completa en nuestro sitio (enlace en el perfil).\nAgende por WhatsApp: 33 2511 7182",
+      "hashtags": [
+        "cablegimnasio",
+        "multiestacion",
+        "poleagimnasio",
+        "equipodefuerza",
+        "equipodegimnasio",
+        "mantenimientogimnasio",
+        "mantenimientopreventivo",
+        "gimnasio",
+        "guadalajara",
+        "zapopan",
+        "jalisco"
+      ]
+    },
+    "group": {
+      "message": "Una recomendación para quien administra el gimnasio de un condominio, hotel u oficina: recorran con la vista los cables de las multiestaciones y poleas, de punta a punta. Si el recubrimiento está agrietado o se ven hilos de acero, ese equipo debe dejar de usarse y llevar un aviso hasta que se cambie el cable.\n\nEn Polein lo revisamos en cada mantenimiento preventivo, cada 2 a 3 meses en gimnasios. Además del cable, conviene ver poleas, grapas, selector y guías.\n\nGuía completa: https://polein.com.mx/blog/cambio-cable-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=cambio-cable-gimnasio\n\nSi alguien necesita revisión, con gusto por WhatsApp: https://wa.me/523325117182?text=Hola%20Polein",
+      "link": "https://polein.com.mx/blog/cambio-cable-gimnasio/?utm_source=facebook-grupos&utm_medium=social&utm_campaign=cambio-cable-gimnasio"
+    },
+    "slides": [
+      {
+        "title": "¿Cómo está el cable del equipo?",
+        "body": "Una pieza de desgaste y de seguridad que conviene revisar."
+      },
+      {
+        "title": "Recubrimiento dañado",
+        "body": "Agrietado, cortado o abultado: el acero se desgasta más rápido."
+      },
+      {
+        "title": "Hilos de acero expuestos",
+        "body": "Retire el equipo de uso y coloque un aviso hasta cambiar el cable."
+      },
+      {
+        "title": "Herrajes y extremos",
+        "body": "Grapas flojas, guardacabo deformado o bola tope quebrada."
+      },
+      {
+        "title": "Selector que no entra",
+        "body": "Si la pila no regresa completa, puede ser un cable estirado o mal ajustado."
+      },
+      {
+        "title": "¿Cada cuánto revisarlo?",
+        "body": "En cada mantenimiento preventivo: cada 2 a 3 meses en gimnasios."
+      },
+      {
+        "title": "¿Su equipo necesita servicio?",
+        "body": "Escríbanos por WhatsApp y agende su revisión."
+      }
+    ],
+    "reviewNotes": "",
+    "warnings": [],
+    "approvedAt": "2026-12-30T17:05:00.000Z",
+    "images": [
+      "/social/2026-12-30-cambio-cable-gimnasio/01.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/02.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/03.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/04.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/05.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/06.jpg",
+      "/social/2026-12-30-cambio-cable-gimnasio/07.jpg"
+    ]
   }
 ]
