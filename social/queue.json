@@ -415,7 +415,7 @@
   },
   {
     "id": "2026-12-30-eliptica-hace-ruido",
-    "status": "approved",
+    "status": "published",
     "source": {
       "type": "blog",
       "slug": "eliptica-hace-ruido",
@@ -496,7 +496,7 @@
   },
   {
     "id": "2026-12-30-cambio-cable-gimnasio",
-    "status": "approved",
+    "status": "published",
     "source": {
       "type": "blog",
       "slug": "cambio-cable-gimnasio",

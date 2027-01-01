@@ -94,5 +94,43 @@
       "permalink": "https://www.instagram.com/p/DhltH0YCVzS/",
       "publishedAt": "2026-12-30T22:17:06.522Z"
     }
+  },
+  {
+    "id": "2026-12-30-eliptica-hace-ruido",
+    "source": {
+      "type": "blog",
+      "slug": "eliptica-hace-ruido",
+      "url": "https://polein.com.mx/blog/eliptica-hace-ruido/"
+    },
+    "facebook": {
+      "postId": "349694218235724_122204318108424195",
+      "url": "https://www.facebook.com/122201497046424195/posts/122204318108424195",
+      "publishedAt": "2027-01-01T16:02:01.882Z"
+    },
+    "updatedAt": "2027-01-01T16:02:44.013Z",
+    "instagram": {
+      "mediaId": "18113525570363918",
+      "permalink": "https://www.instagram.com/p/DhqL3h-ibge/",
+      "publishedAt": "2027-01-01T16:02:44.013Z"
+    }
+  },
+  {
+    "id": "2026-12-30-cambio-cable-gimnasio",
+    "source": {
+      "type": "blog",
+      "slug": "cambio-cable-gimnasio",
+      "url": "https://polein.com.mx/blog/cambio-cable-gimnasio/"
+    },
+    "facebook": {
+      "postId": "349694218235724_122204319020424195",
+      "url": "https://www.facebook.com/122201497046424195/posts/122204319020424195",
+      "publishedAt": "2027-01-01T16:02:59.019Z"
+    },
+    "updatedAt": "2027-01-01T16:03:38.744Z",
+    "instagram": {
+      "mediaId": "18054739805818933",
+      "permalink": "https://www.instagram.com/p/DhqL-dpiQP-/",
+      "publishedAt": "2027-01-01T16:03:38.744Z"
+    }
   }
 ]
